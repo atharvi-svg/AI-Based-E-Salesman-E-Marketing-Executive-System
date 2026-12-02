@@ -197,3 +197,10 @@ python test_e2e_workflow.py
 ## License
 
 This project is for academic purposes as part of the Jackfruit SE Mini-Project.
+
+---
+
+## Contributors
+
+- [Arun R K](https://github.com/arunkadli)
+- [Chandana Rani S](https://github.com/atharvi-svg)
